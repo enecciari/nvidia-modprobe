@@ -1,3 +1,9 @@
+nvidia-modprobe (620.85.02-1) unstable; urgency=medium
+
+  * New upstream version
+
+ -- Emiliano Necciari <e.necciari@blogic.it>  Web,  2 Dec 2026 06:45:32 +0100
+
 nvidia-modprobe (620.73.04-1) unstable; urgency=medium
 
   * New upstream version
